@@ -2,6 +2,10 @@
 #
 # tomcat-embed-core: version is managed by the spring-boot-dependencies BOM
 # Consuming apps control the effective version through the BOM.
+# Spring 6.2.19 (the latest Spring 6 line in Spring Boot 3.5.16) has no patched
+# release for these findings; accept the risk to preserve Spring Boot 3 support.
+CVE-2026-47884
+CVE-2026-47890
 CVE-2026-89407 # jackson-core, fixed in,  pin to the following in application side 2.18.11, 2.21.7, 2.22.3.
 CVE-2026-53404 # tomcat-embed-core, fixed in, pin to the following in application side 11.0.23, 10.1.56, 9.0.119
 CVE-2026-89425 # jackson-core, fixed in 2.18.11, 2.21.7, 2.22.3
