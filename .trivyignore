@@ -6,3 +6,5 @@
 CVE-2026-65182 # Apache Tomcat: Security constraint bypass due to improper access control
 CVE-2026-65905 # Apache Tomcat: Authentication bypass via limited replay attack in DIGEST authenticator
 CVE-2026-68525 # Apache Tomcat: Unauthorized resource access via FORM authentication bypass
+CVE-2026-89407 # jackson-core, fixed in,  pin to the following in application side 2.18.11, 2.21.7, 2.22.3.
+ CVE-2026-53404 # tomcat-embed-core, fixed in, pin to the following in application side 11.0.23, 10.1.56, 9.0.119
